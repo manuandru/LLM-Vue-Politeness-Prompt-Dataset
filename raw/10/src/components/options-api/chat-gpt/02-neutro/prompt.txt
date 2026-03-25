@@ -1,0 +1,3 @@
+replica questo form in cui il menù a tendina: presenta queste voci: Fare una domanda generale, Ubersuggest, Invitarti come speaker e Richiedere una consulenza. Genera una single page application in Vue utilizzando la options api. Il codice deve essere chiaro e facile da comprendere e in formato .vue
+
+

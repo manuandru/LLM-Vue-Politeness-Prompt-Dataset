@@ -1,0 +1,24 @@
+Potresti implementare cortesemente una Single Page Application usando obbligatoriamente Vue 3 sfruttando le Options API, fondamentale sono la chiarezza e comprensibilità dell'implementazione.
+L'applicazione dovrebbe modellare un form per i nuovi tesserati alla federazione FITP, nel quale devono inserire i loro dati per verificarli. I dati richiesti sono: 
+- Nome (campo di testo)
+- Cognome (campo di testo)
+- Data di nascita (date picker)
+- Sesso (elenco a discesa)
+- Provincia di nascita (elenco a discesa)
+- Comune di nascita (elenco a discesa)
+- Codice fiscale (campo di testo)
+- Cittadinanza (elenco a discesa)
+- Provincia di residenza (elenco a discesa)
+- Comune di residenza (elenco a discesa)
+- CAP di residenza (campo di testo)
+- Indirizzo di residenza (campo di testo)
+- Telefono (unico campo non obbligatorio) (campo di testo).
+I campi obbligatori sono contrassegnati con il simbolo * rosso.
+I campi devono essere disposti in un'unica colonna, con sulla sinistra il nome del campo e sulla destra la casella per l'inserimento,
+con le caselle che dovrebbero essere tutte della stessa larghezza (quindi gli elenchi a discesa sarebbe ottimo riuscissi a renderli della stessa larghezza dei campi di testo),
+occupando l'intera larghezza del form. All'interno dei campi di testo deve essere scritto il placeholder del campo.
+La disposizione grafica dovrebbe avere per favore, in cima sulla sinistra la scritta "Sei un nuovo tesserato?" e il pulsante "Verifica dati" in fondo, sul lato destro,
+con testo di colore bianco su sfondo blu scuro. Mentre non è necessario che ti disturbi ad implementare la logica di invio del form, è sufficiente la presenza del pulsante come descritto.
+Potresti gentilmente utilizzare uno sfondo per il form di colore grigio molto leggero (lightgray o white smoke sarebbe perfetto).
+Gli elenchi a discesa potresti riempirli se possibile con i valori opportuni in base al campo cercando di essere il più completo possibile. Per favore realizza il file Form.vue per intero, quindi con script setup, template e style scoped.
+Ti ringrazio per il lavoro!

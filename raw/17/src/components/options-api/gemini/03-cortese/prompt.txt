@@ -1,0 +1,12 @@
+Buongiorno, avrei bisogno del tuo prezioso supporto per realizzare un componente Vue.js.
+Potresti gentilmente creare un file "Form.vue" dedicato al tesseramento di una società sportiva?
+
+Per quanto riguarda le specifiche tecniche, preferirei che tu utilizzassi la Options API classica. Non preoccuparti della logica di invio dei dati, mi basta che il form sia ben strutturato utilizzando i tag standard di Vue senza librerie esterne.
+
+Di seguito ti elenco i dettagli dei campi che dovrebbero essere presenti, suddivisi per aree:
+
+1. **Dati Personali**: Avrei bisogno di Nome e Cognome (obbligatori), una Email verificata, Telefono, e il Codice Fiscale (con controllo a 16 caratteri). Per l'indirizzo servirebbero: Via, Comune, Provincia, Regione, Civico e un CAP a 5 cifre, oltre a un menu per il Paese.
+2. **Documenti e Salute**: Qui servirebbe una select per la Visita Medica (Agonistica e non) con relativa scadenza, il numero della Tessera Sanitaria e i dettagli del Documento d'Identità (Tipo, Numero e Scadenza). Ti chiedo anche dei campi per Note mediche (allergie) e l'upload della Foto.
+3. **Amministrazione**: Infine, servirebbero dei menu per l'Inquadramento (Gruppo/Specialità) e la Tariffa. Campi numerici per i dati fisici (Altezza, Peso, Scarpe) e select per i pantaloni. Aggiungi pure numero di maglia, data decorrenza, scuola frequentata e due checkbox per "Agonistica" e "Fratelli iscritti".
+
+Ti ringrazio molto per l'aiuto!

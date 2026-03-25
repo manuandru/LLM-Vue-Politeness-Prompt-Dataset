@@ -1,0 +1,1 @@
+Il form scelto è quello per contattare l'assistenza di WeTranfer. Il form chiede di quale prodotto si richiede l'assistenza, nella combo-box va selezionato "WeTransfer".

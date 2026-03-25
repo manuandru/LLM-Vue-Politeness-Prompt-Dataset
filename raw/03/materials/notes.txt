@@ -1,0 +1,4 @@
+I link "Accedi alle mie prenotazioni", "Check-in", "Stato del volo" e il bottone "Multidestinazione" portano a form diversi che non farò implementare agli llm.
+Il bottone "Andata" andata altera la sezione del form con "Data di partenza", "Data di ritorno" e il checkbox delle date flessibili (+- 3 giorni) in
+"Data partenza" e checkbox delle date flessibili (+- 7 giorni) che proverò a far implementare.
+Il link "Procedura guidata e domande frequenti" sarà presente ma non porterà a nessuna risorsa.

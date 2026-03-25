@@ -1,0 +1,10 @@
+Genera una Single Page Application sotto forma di Single-File Component (SFC) in Vue.js.
+Specifiche tecniche richieste:
+- Utilizzo della Composition API.
+- Nessuna dipendenza esterna per lo stile o la logica.
+- Codice chiaro, commentato ove necessario e pronto per l'ambiente di produzione.
+- Struttura semantica HTML corretta.
+
+Il componente deve implementare rigorosamente il form di skyscanner per la ricerca dei voli (https://www.skyscanner.it/),
+ti condivido anche l'immagine per essere più chiaro quello che devi fare, mi raccomando tutte le parti del form devono
+essere funzionanti e utilizzabili (compresa scelta viaggiatori e calendario, quindi selezione della data di andata e ritorno).

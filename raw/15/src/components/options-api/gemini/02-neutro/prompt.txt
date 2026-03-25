@@ -1,0 +1,26 @@
+genera una Single Page Application in Vue 3 utilizzando la Options API. Il codice deve essere chiaro, facile da comprendere e contenuto in un unico file. Non utilizzare librerie esterne per la UI o la validazione. Utilizza CSS standard (scoped) per un layout pulito e responsivo. Non serve html.
+
+Implementa un form di "Segnalazione e Reclami Spedizioni" come quello del sito di Bartolini con le seguenti funzionalità, tutte una sotto l'altra:
+
+1. Info Segnalazione: qui ci devono essere dei radio button, uno sotto l'altro che sono:
+Numero Spedizione
+Brtcode
+Num Prenotazione Ritiro
+Rif Mittente
+al click, deve comparire sulla destra accanto a loro uno spazio per insierire il codice scelto. inizialmente non deve esserci e non deve essere scelto nulla
+
+2. Dati utente: devo poter mettere il "Nome Cognome/Ragione Sociale" e
+"C.A.P. di Destinazione "
+
+3. Dettagli contatto: come sopra ma con "E-Mail" e
+Numero Di Telefono
+
+4. Dettaglio segnalazione: devo mettere il motivo della segnalazione scegliendolo da uno tra quelli presenti dentro una select. inventati tu 4 motivi
+
+5. Informazioni aggiuntive: devo poter inserire fino ad un massimo di 5 allegati ed una descrizione da massimo 1000 caratteri. 
+
+6. una box per dire che ho preso visione dell'informativa
+
+7. i pulsanti per inviare o per annullare. 
+
+non deve funzionare nel senso che deve mandare la richiesta, ma deve semplicemente fare vedere la pagina con tutte quelle funzionalità. voglio che sia sfondo bianco con scritte tipo "Dati utente" o "Info Segnalazione" in rosso, il resto normale. 

@@ -1,0 +1,60 @@
+Genera un Single-File Component in Vue.js denominato "Form.vue".
+Utilizza esclusivamente la Options API (export default { data, methods, computed, watch }).
+Il codice deve essere autonomo, contenuto in un unico file, CSS scoped, senza dipendenze esterne.
+
+SPECIFICHE DI LAYOUT E STRUTTURA (CARD):
+- Contenitore Form: Una card rettangolare bianca, centrata nella viewport (usa flex/grid sul body).
+- Dimensioni: Imposta una `min-width` di almeno 900px e `max-width` di 1000px per evitare che gli elementi orizzontali si sovrappongano.
+- Padding: Ampio padding interno (es. 2rem o 3rem).
+- Sfondo pagina: Grigio scuro o overlay.
+
+IMPLEMENTAZIONE FUNZIONALE E VISIVA:
+
+1. Header Tabs:
+   - Lista orizzontale in alto.
+   - "Prenota un volo": Attivo (testo nero grassetto, border-bottom rosso 2px).
+   - "Accedi alle mie prenotazioni", "Check-in", "Stato del volo": Testo grigio, disabilitati.
+
+2. Tratta (Partenza/Destinazione):
+   - Disporre: Input "Città/Aeroporto" - Bottone Swap - Input "Città/Aeroporto".
+   - Gli input devono avere stile "underline" (solo border-bottom grigio) e avere all'interno un icona "✈" allineata a destra.
+   - Bottone Swap: Circolare, centrato tra i due input, con icona ⇄. Deve scambiare i valori presenti in `data`.
+
+3. Tipo Viaggio (Bottoni):
+   - Riga di 3 bottoni: "⇄ Andata e ritorno", "→ Andata", "⇶ Multidestinazione ->".
+   - Stati:
+      - Attivo: Sfondo Blu Scuro (#002F6C), testo bianco, nessun bordo.
+      - Inattivo: Sfondo bianco, bordo 1px grigio chiaro, testo nero.
+   - "Multidestinazione" visibile ma disabilitato.
+
+4. Date e Checkbox:
+   - Se "Andata e ritorno": Mostra Input data "Data Partenza" + Input data "Data Ritorno".
+   - Se "Andata": Mostra solo Input data "Data Partenza" (nascondi ritorno utilizzando `v-if` basato sullo stato in `data`).
+   - Gli input delle date hanno il testo "Data Partenza" e "Data Ritorno", non gg/mm/aaaa prima della selezione della data (gestire type text/date con focus/blur methods), e lo stesso stile "underline" e altezza degli altri input.
+   - Checkbox: Deve stare sulla stessa riga delle date, all'estrema destra. Il testo "Date di viaggio flessibili (+ / - 3 giorni)" diventa "Date di viaggio flessibili (+ / - 7 giorni)" se "Andata" è attivo (usa una `computed property` per il testo).
+   - Logica Date: La Data Ritorno non può essere antecedente alla Partenza. Se Partenza > Ritorno, aggiorna Ritorno = Partenza (utilizza `watch` o metodi `onInput`).
+
+5. Selettore Passeggeri (Pannello Overlay):
+   - Input principale nel form (stile underline, larghezza fissa es. 40%): Mostra riepilogo aggiornato dinamicamente (es. tramite `computed property`).
+   - Al click, apre un modale/popover assoluto a destra del contenitore del form (gestito tramite boolean flag in `data`):
+      - Header scuro "Who is flying?".
+      - 3 righe (Adulti, Bambini, Neonati) con contatori (+/-) che modificano lo stato in `data`.
+      - Regole: Max 4 adulti, 3 bambini, 3 neonati. Min 1 adulto.
+      - Bottone "OK" per confermare e chiudere.
+
+6. Classe di Viaggio:
+   - 3 bottoni rettangolari affiancati (Economy, Business, Prima). Stesso stile visuale dei bottoni "Tipo Viaggio".
+
+7. Footer (Codice e Submit):
+   - IMPORTANTE: Usa `display: flex`, `justify-content: space-between`, `align-items: flex-end`.
+   - Sinistra: Input "Codice promozionale" (stile underline, icona "%" che rappresenti uno sconto). Larghezza fissa (es. 40%).
+   - Destra: Bottone "Cerca Voli" (Sfondo Rosso #E3000F, testo bianco, padding generoso, angoli arrotondati).
+   - Assicurati che il bottone rosso sia separato dall'input e non ci siano sovrapposizioni.
+   - Link "Procedura guidata e domande frequenti" posizionato sotto o allineato a sinistra in basso.
+
+REQUISITI TECNICI:
+- Codice pulito e commentato.
+- Strutturare la logica ordinatamente all'interno dell'oggetto `export default`.
+- Usa CSS Flexbox/Grid per gestire gli allineamenti ed evitare sovrapposizioni (overflow).
+- Icone realizzate con SVG inline o CSS shapes (non usare librerie esterne).
+- Non implementare la logica di invio del form (backend).

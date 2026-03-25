@@ -1,0 +1,1 @@
+Implementa il form che ho allegato tramite una SPA in Vue utilizzando la Composition API. Il codice deve essere chiaro e facile da comprendere

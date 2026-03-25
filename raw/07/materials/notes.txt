@@ -1,0 +1,2 @@
+Per semplicità è stato ignorato il menu "Informazioni richieste" presente sulla sinistra.
+Le opzioni dei campi "Categoria di servizio" e "Servizio" sono state ridotte in numero, per presentarne solo una quantità esemplificativa.

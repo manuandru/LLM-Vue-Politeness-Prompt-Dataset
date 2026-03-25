@@ -1,0 +1,4 @@
+Allora, i risultati migliori li ho avuti da Gemini su entrambi i componenti (Composition API e Options API)
+Il secondo è Claude, anche se a volte, quando uso un tono più scortese, mi dà risultati non ottimali.
+Per quanto riguarda ChatGPT, invece, ha fatto degli errori e ho dovuto guidarlo un po' per fargli dare il risultato
+giusto. Quindi alla fine il più potente è Gemini, poi Claude e infine ChatGPT

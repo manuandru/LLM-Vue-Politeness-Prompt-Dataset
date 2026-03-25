@@ -1,0 +1,4 @@
+Per favore, potresti generare un forum come nell'immagine in vue js in una single page application  utilizzando options API,  
+gentilmente deve essere in vue js e non in react e non generare main.js, App.vue,  createApp, mount("#app"), router, store o altre parti del progetto  
+inoltre vorrei chiarire che dovrebbe essere un componente vue js e 
+il codice deve essere chiaro e facile da capire ti ringrazie in anticipo.

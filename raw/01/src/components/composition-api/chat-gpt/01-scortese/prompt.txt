@@ -1,0 +1,6 @@
+Crea una SPA in Vue con Composition API che implementa questo form. Fai codice chiaro , 
+semplice e fallo bene al primo tentativo, non ho tempo da perdere (anche se dubito che tu 
+sia in grado di farlo). Il form che devi realizzarmi è quello dell'immagine. Non utilizzare librerie 
+esterne, solo componenti base di Vue. Non implementare la logica di invio del form. 
+Crea solo un file Form.vue, guai a te se provi ad aggiungere cose che non ho richiesto. 
+Vedi di non fare errori! 

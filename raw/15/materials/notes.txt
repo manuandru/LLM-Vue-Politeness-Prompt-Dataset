@@ -1,0 +1,2 @@
+per quanto riguarda la generazione dei form da claude ho dovuto specificare di voler generare solo il codice dentro 
+i tag altrimenti mi generava anche il codice html di base che non mi serviva.

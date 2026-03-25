@@ -1,0 +1,1 @@
+Rispetto agli screenshot ed al link del form, non ho implementato la checkbox "Si tratta di un problema tecnico?" in quanto fa comparire molti altri campi in modo dinamico

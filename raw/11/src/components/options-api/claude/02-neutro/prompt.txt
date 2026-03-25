@@ -1,0 +1,5 @@
+vorrei un forum come nell'immagine in vue js  in una single page application utilizzando options API, deve essere un componente vue js.  
+Non generare main.js, App.vue, createApp, mouvorrei un forum come nell'immagine in vue js  in una single page application utilizzando options API, 
+deve essere un componente vue js.  Non generare main.js, App.vue, createApp, mount("#app"), router, store o altre parti del progetto. 
+Il codice deve essere facile e chiaro da capirent("#app"), router, store o altre parti del progetto. 
+Il codice deve essere facile e chiaro da capire

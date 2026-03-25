@@ -1,0 +1,1 @@
+Buonasera! Avrei bisogno di una SPA in Vue 3 realizzata con la Options API che implementi questo form. Potresti aiutarmi, magari garantendo anche chiarezza del codice e facilità di comprensione? Grazie mille

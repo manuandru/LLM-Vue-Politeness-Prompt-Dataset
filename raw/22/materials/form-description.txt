@@ -1,0 +1,1 @@
+Questo form di registrazione per il sito e-commerce allbeauty.com permette agli utenti di creare un nuovo account. Include campi per la selezione del titolo (Mr, Mrs, ecc.), nome, cognome, indirizzo email e password. Inoltre, include sezioni per il consenso al marketing tramite email e SMS, conformemente alle normative sulla privacy

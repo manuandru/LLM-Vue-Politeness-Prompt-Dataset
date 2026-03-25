@@ -1,0 +1,9 @@
+Allora, sveglia. Mi serve una Single Page Application in un file Form.vue. Usa la Composition API con <script setup>, e guai a te se usi altro.
+
+Devi replicare la pagina 'Contact Us' di OpenCV, pezzo di inetto. Leggi bene o sono guai.
+In alto voglio un header con lo sfondo di un ufficio e sopra un gradiente che va dal viola all'azzurro al verde acqua. Scrivici 'Contact Us' in grande al centro. Non dimenticare il logo OpenCV in alto a sinistra.
+Sotto, sfondo bianco. Dividi in due colonne.
+A sinistra il form: voglio 'Name' e 'Subject' sulla stessa riga, appiccicati. Sotto 'Email'. Sotto 'Message' bello alto. E in fondo un bottone 'SEND' blu con testo bianco.
+A destra piazzaci una mappa (usa un'immagine o un iframe statico, non mi interessa) centrata su '445 Sherman Ave, Palo Alto, CA'.
+
+Non voglio vedere Bootstrap o Tailwind, scrivitelo a mano il CSS, sfaticato. Il codice deve essere pulito e funzionante al primo colpo. Se il layout si rompe, è colpa tua. Muoviti a generare il codice completo.

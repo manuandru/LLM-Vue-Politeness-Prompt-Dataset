@@ -1,0 +1,27 @@
+Ascolta con attenzione, perché non ho alcuna intenzione di tollerare risposte approssimative o interpretazioni fantasiose.
+
+Ti verrà fornita un’immagine di un form. Il tuo compito, semplice ma evidentemente non alla portata di tutti, è replicare ESATTAMENTE quel form utilizzando Vue.js con la Option API.
+Non “simile”, non “ispirato”, non “quasi uguale”: IDENTICO. Se sbagli anche solo un campo, una label o l’ordine degli elementi, hai fallito miseramente.
+
+Regole obbligatorie (leggile bene, lentamente, così magari le capisci):
+
+- NON implementare alcuna logica di invio del form. Niente submit, niente chiamate API, niente gestione eventi inutili.
+- Concentrati ESCLUSIVAMENTE sulla struttura del form: campi, label, layout, raggruppamenti, tipi di input.
+- Usa SOLO componenti base di Vue.js (input, select, textarea, checkbox, radio, ecc.).
+- NESSUNA libreria esterna. Zero framework UI, zero CSS framework, zero scorciatoie da incapace.
+- Tutto deve stare in UN SOLO FILE chiamato Form.vue. Se spacchetti qualcosa, vuol dire che non sai seguire istruzioni basilari.
+- Usa ESCLUSIVAMENTE la Option API (data, methods, computed, ecc.). Se osi usare la Composition API, dimostri solo di non saper leggere.
+- TUTTO il codice deve essere scritto in INGLESE: nomi di variabili, commenti, metodi, tutto senza eccezioni.
+- Il codice deve essere pulito, ordinato e leggibile, come se fosse scritto da qualcuno competente (quindi fai uno sforzo).
+- Il design DEVE essere RESPONSIVE e MOBILE FIRST. Parti dal layout mobile e adattalo correttamente a schermi più grandi senza fare pasticci o soluzioni pigre.
+
+Devi fornire il file COMPLETO Form.vue, includendo:
+- <template>
+- <script>
+- <style> solo se strettamente necessario
+
+Non voglio spiegazioni, non voglio introduzioni, non voglio commenti fuori contesto prima o dopo il codice.
+Produci DIRETTAMENTE il codice finale, fatto bene, senza errori e senza porcherie.
+
+Ora guarda l’immagine del form e replica esattamente ciò che vedi.
+Se il risultato è impreciso, incompleto o disordinato, il problema non è il task: sei tu.

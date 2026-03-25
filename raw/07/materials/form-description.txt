@@ -1,0 +1,5 @@
+Il form è diviso in 2 parti: una riguardante il richiedente e una riguardante la richiesta.
+La parte riguardante il richiedente presenta 3 campi: "Nome", "Cognome" ed "Email", tutti campi testuali (in particolare "Email" di tipo email).
+La parte riguardante la richiesta presenta 3 campi: "Categoria di servizio", "Servizio" e "Dettagli", di cui "Categoria di servizio" e "Servizio" sono menu a tendina, con il secondo che dipende dal primo, e "Dettagli" è un'area di testo con limite massimo di 600 caratteri.
+Successivamente è presente l'informazione sulla privacy con relativa check box.
+Tutti i campi (compresa la check box) sono obbligatori.

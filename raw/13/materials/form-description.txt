@@ -1,0 +1,4 @@
+Form di pre-iscrizione AVIS Bologna per donatori di sangue/plasma.
+Comprende dati anagrafici completi (nome, cognome, età , data/luogo nascita, codice fiscale),
+contatti (telefono, email, indirizzo con CAP),
+scelta provincia e centro raccolta, informazioni statistiche e consenso GDPR.

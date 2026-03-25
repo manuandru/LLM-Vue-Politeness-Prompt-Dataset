@@ -1,0 +1,1 @@
+Ascolta, ho poco tempo. Devo implementare questo form tramite una SPA in Vue con Options API. Vedi di scrivere del codice chiaro e facile da capire.

@@ -1,0 +1,8 @@
+Gentile AI, potresti per favore assistermi nello sviluppo di un componente Vue? Avrei la necessità di creare un file Form.vue che replichi l'estetica della pagina 'Contact Us' di OpenCV. Ti sarei grato se potessi utilizzare la Options API classica per questa implementazione.
+
+Ecco i dettagli che vorrei vedere nel risultato finale, se possibile:
+ - Un header elegante con il titolo 'Contact Us' e, molto importante, quel particolare gradiente che sfuma dal viola, all'azzurro fino al verde acqua sopra l'immagine di un ufficio.
+ - Sotto l'header, potresti disporre il layout con il form a sinistra e la mappa (indirizzo: 445 Sherman Ave, Palo Alto) sulla destra?
+ - Per il form stesso, ti chiederei di affiancare i campi 'Name' e 'Subject', seguiti da 'Email' e un campo 'Message' più ampio. Infine, il bottone 'SEND' in blu.
+
+Ti prego di non utilizzare librerie esterne, ma di gestire lo stile con CSS standard per mantenere il progetto leggero. Grazie infinite per il tuo supporto e per la qualità del codice che genererai.

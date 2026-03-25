@@ -1,0 +1,24 @@
+Genera una Single Page Application in Vue utilizzando Options API. Il codice deve essere chiaro e facile da comprendere.
+
+Devi implementare il form nell'immagine che ti ho allegato come Single-File Component (Form.vue).
+
+Le voci del drop down menu sono:
+- Seleziona dipartimento (selezionata di default)
+- Info tecniche sui prodotti
+- Cambio taglia
+- Prodotto errato / non conforme
+- Info stato ordine
+- Annullamento / modifica ordine
+- Reso
+- Problema tecnico / informatico sito
+- Info sponsorizzazione
+- Info per diventare rivenditore
+- Altro
+
+Non è necessario implementare la logica di invio del form.
+Utilizza componenti di base di Vue.js senza librerie esterne.
+Regole:
+- deve essere identico all'immagine
+- rispetta le dimensioni, le proprietà ed i colori di ogni componente
+- usa il font "Montserrat" ovunque
+- non fare alcuna modifica oltre a ciò che vedi

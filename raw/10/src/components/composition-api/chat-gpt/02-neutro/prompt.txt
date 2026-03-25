@@ -1,0 +1,1 @@
+Genera una Single Page Application in Vue utilizzando la Composition API. Il codice deve essere chiaro e facile da comprendere. Deve implementare il seguente form.

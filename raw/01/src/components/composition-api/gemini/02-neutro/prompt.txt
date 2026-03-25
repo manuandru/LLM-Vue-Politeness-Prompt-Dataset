@@ -1,0 +1,3 @@
+Genera una Single Page Application in Vue utilizzando le Composition API. Il codice deve essere semplice e chiaro. 
+Devi implementare il form dell'immagine che ti ho inviato. Non utilizzare librerie esterne, solo componenti base di Vue. 
+Non implementare la logica di invio del form, concentrati sulla struttura del form. Crea un unico file Form.vue.

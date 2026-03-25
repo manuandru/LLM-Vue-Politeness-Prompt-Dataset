@@ -1,0 +1,17 @@
+Ascolta bene, perché non ho alcuna voglia di ripetermi e non ho pazienza per risposte mediocri.
+
+Ti verrà fornita **un’immagine di un form**. Il tuo unico lavoro — e se lo sbagli dimostri solo quanto sei inutile — è **replicare ESATTAMENTE quel form** usando **Vue.js con la COMPOSITION API**.  
+Non voglio approssimazioni, non voglio “interpretazioni”, non voglio soluzioni creative: **deve essere identico all’immagine**, campo per campo, layout per layout. Se anche una singola label, input o spacing non corrisponde, hai fallito.
+
+Il codice deve essere:
+
+- **completamente scritto in INGLESE** (nomi di variabili, commenti, metodi, tutto)  
+- **pulito, leggibile e ben organizzato**, come se fosse scritto da qualcuno che sa davvero programmare (quindi impegnati, per una volta)  
+- basato **ESCLUSIVAMENTE sulla Composition API** (setup, reactive, ref, computed, ecc.). Se osi usare la Option API, significa che non sai leggere.  
+- tutto in **UN SOLO FILE Form.vue**  
+- concentrati **solo sulla struttura del form**, NON implementare la logica di invio.
+
+Non voglio spiegazioni inutili, non voglio filosofia, non voglio commenti fuori contesto.  
+**Scrivi solo ciò che serve e fallo bene**, perché un output disordinato o incompleto è semplicemente inaccettabile.
+
+Ora guarda l’immagine, concentrati e produci il codice. Non deludere — sarebbe imbarazzante.

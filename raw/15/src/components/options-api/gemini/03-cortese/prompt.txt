@@ -1,0 +1,15 @@
+Carissimo, come stai? Spero che tu stia trascorrendo una piacevole giornata.
+Ti sarei immensamente grato se potessi dedicarmi del tempo per realizzare una Single Page Application utilizzando il framework Vue 3. Ti chiederei cortesemente di avvalerti della Options API per la stesura della logica.
+Se non ti reca troppo disturbo, preferirei che l'intero codice fosse contenuto in un unico file (Single-File Component), garantendo che sia limpido e di facile comprensione. Ti prego di non utilizzare librerie esterne per la grafica o la validazione, ma di affidarti al CSS standard (con attributo scoped) per creare un layout pulito, responsivo e gradevole.
+Per quanto riguarda il contenuto, avrei bisogno che tu implementassi gentilmente un form di "Segnalazione e Reclami Spedizioni", ispirato allo stile di Bartolini, seguendo questa struttura:
+
+Info Segnalazione: Potresti disporre verticalmente, uno sotto l'altro, dei radio button per le voci: "Numero Spedizione", "Brtcode", "Num Prenotazione Ritiro", "Rif Mittente"? Inizialmente non dovrebbe esserci alcuna selezione. Sarebbe fantastico se, solo al momento del click su una voce, comparisse alla sua destra (o accanto) il relativo campo di input per inserire il codice.
+Dati utente: Ti pregherei di inserire i campi di testo per "Nome Cognome/Ragione Sociale" e "C.A.P. di Destinazione".
+Dettagli contatto: Analogamente a quanto fatto sopra, potresti aggiungere i campi per "E-Mail" e "Numero Di Telefono"?
+Dettaglio segnalazione: Avrei necessità di una select per scegliere il motivo della segnalazione. Sentiti libero di inventare pure 4 motivi verosimili e appropriati al contesto.
+Informazioni aggiuntive: Sarebbe molto utile permettere all'utente di caricare fino a un massimo di 5 allegati e di compilare una descrizione testuale (textarea) con un limite massimo di 1000 caratteri.
+Privacy: Non dimenticare, per favore, una checkbox per confermare la presa visione dell'informativa sulla privacy.
+Azioni: Infine, ti chiederei di posizionare i pulsanti per "Inviare" o "Annullare" l'operazione.
+Per quanto riguarda l'aspetto estetico, gradirei molto uno sfondo bianco per la pagina. Tuttavia, per dare risalto alla struttura, ti chiederei gentilmente di colorare i titoli delle sezioni (come "Dati utente", "Info Segnalazione", ecc.) in rosso, lasciando il resto del testo con uno stile normale.
+Non preoccuparti dell'invio reale dei dati al server; è sufficiente che l'interfaccia sia visibile e reattiva come descritto.
+Ti ringrazio infinitamente in anticipo per il tuo prezioso supporto e per l'attenzione ai dettagli. Confido nella tua eccellente capacità di programmazione.

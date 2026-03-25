@@ -1,0 +1,9 @@
+form di ricerca voli di AirChina.
+Sono presenti:
+due textbox per la ricerca di origine e destinazione volo con un button per swappare le entry;
+tre box/button per la selezione "andata e ritorno", "andata" e "multidestinazione";
+due box per la selezione delle date di andata e ritorno (solo di andata se "andata" è stato selezionato) e un checkbox per le date flessibili;
+un box per la selezione del numero di passeggeri;
+tre box/button per la selezione della classe (economy, business, prima classe);
+un textbox per l'inserimento di un eventuale codice promozionale e il pulsante di invio del form "Cerca Voli";
+un testo link "Procedura guidata e domande frequenti".

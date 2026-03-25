@@ -1,0 +1,13 @@
+Creare una Single Page Application Vue nel file Form.vue adottando il paradigma Composition API (<script setup>). L'obiettivo è la riproduzione del layout del form di contatto OpenCV.
+
+Specifiche UI:
+1. Header: Sfondo con immagine ufficio e overlay gradiente (sinistra-destra: viola, azzurro, verde acqua). Titolo 'Contact Us' centrato, colore bianco. Logo OpenCV in alto a sinistra.
+2. Main Content: Layout a due colonne su sfondo bianco.
+3. Colonna Sinistra (Form): Campi input con label/placeholder.
+ - Riga 1: 'Name' e 'Subject' allineati orizzontalmente (50% larghezza ciascuno).
+ - Riga 2: 'Email' (100% larghezza).
+ - Riga 3: 'Message' (textarea alta).
+ - Footer: Bottone 'SEND' (sfondo blu #007bff, testo bianco).
+4. Colonna Destra (Mappa): Visualizzazione mappa centrata su '445 Sherman Ave, Palo Alto, CA, 94306, USA'. È accettabile un placeholder visivo o iframe.
+
+Vincoli: Utilizzare solo CSS nativo. Non implementare logica di backend, focalizzarsi sulla struttura HTML/CSS e reattività dei dati. Il codice deve essere pronto all'uso.

@@ -1,0 +1,3 @@
+Per accedere effettivamente al form descritto, partendo dal link, bisogna selezionare la voce "Assistenza per l'account".
+Per semplicità il campo di selezione multipla del titolo di problema, che nel sito originale è innestato, viene 
+considerato solo al primo livello di selezione.

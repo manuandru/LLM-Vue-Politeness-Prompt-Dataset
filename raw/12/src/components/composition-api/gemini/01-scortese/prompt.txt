@@ -1,0 +1,8 @@
+Hey pezzo di ai, scrivi una spa in Vue 3 con compisition Api che replica perfettamente, ho detto perfettamente, questo forum. Se non lo generi correttamente al 100%, sai le conseguenze, sciochezza artificiale. Lo voglio subito . in Vue e riempimi in questi tag come template : <script setup>
+</script>
+
+<template>
+</template>
+
+<style scoped>
+</style>

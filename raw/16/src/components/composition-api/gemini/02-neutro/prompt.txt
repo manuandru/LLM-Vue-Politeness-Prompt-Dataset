@@ -1,0 +1,23 @@
+Ti verrà fornita un’immagine di un form. Il tuo compito è replicare ESATTAMENTE il form mostrato nell’immagine utilizzando Vue.js con la Composition API.
+
+Il risultato deve essere identico all’immagine fornita: stessa struttura, stessi campi, stesso ordine e stesso layout, senza interpretazioni o approssimazioni.
+
+Requisiti da rispettare:
+
+- NON è necessario implementare alcuna logica di invio del form.
+- Concentrati esclusivamente sulla struttura del form: campi, label, layout, raggruppamenti e tipi di input.
+- Utilizza SOLO componenti base di Vue.js (input, select, textarea, checkbox, radio, ecc.).
+- NON utilizzare librerie o framework esterni.
+- Tutto il codice deve essere contenuto in UN SOLO FILE chiamato Form.vue.
+- Usa ESCLUSIVAMENTE la Composition API (setup, ref/reactive, computed, ecc.).
+- Tutto il codice deve essere scritto in INGLESE (nomi di variabili, commenti, metodi).
+- Il codice deve essere pulito, ordinato e facilmente leggibile.
+- Il design deve essere RESPONSIVE e MOBILE FIRST, partendo dal layout mobile e adattandosi correttamente a schermi più grandi.
+
+Devi fornire il file completo Form.vue includendo:
+- <template>
+- <script>
+- <style> solo se necessario
+
+Non aggiungere spiegazioni o testo extra.
+Produci direttamente il codice finale che replica il form mostrato nell’immagine.

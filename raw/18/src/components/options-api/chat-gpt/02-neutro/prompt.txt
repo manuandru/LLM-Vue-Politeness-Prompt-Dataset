@@ -1,0 +1,30 @@
+Scrivi una SPA in Vue con Options API che implementa questo form. Genera codice chiaro e ben strutturato.
+
+Realizza un form utilizzato per registrarsi per l'utilizzo della carta Fìdaty del supermercato Esselunga.
+
+Il form è centrato sulla pagina.
+
+Esso presenta un titolo centrato con testo "Carta Fìdaty" in grassetto, con sotto la dicitura "* I campi contrassegnati con asterisco sono obbligatori.", allineata alla sinistra del form.
+
+Il form è composto da tre parti, ognuna contenuta in un riquadro color grigio chiaro dai bordi arrotondati. Nella versione mobile, tutti i campi sono uno sotto l'altro. Il testo dei campi, rappresentate il contenuto di ognuno è in blu scuro ed inizialmente dentro al textbox, centrato, e nel momento in cui l'utente inizia a scrivere, tale testo diventa più piccolo e si sposta in alto, rimanendo sempre all'interno del textbox.
+
+Il primo riquadro ha titolo "DATI DELLA TUA CARTA FÌDATY" e contiene tre campi, contenenti i seguenti testi: "Nome:*", "Cognome:*", "Inserisci numero carta fidaty". Nella versione desktop, i primi due campi sono sulla stessa linea, il secondo è nella linea successiva, allineato a sinistra all'interno del form. Ogni campo occupa metà della larghezza della linea, incluso il margine.
+
+Il secondo riquadro ha titolo "CREDENZIALI PER ACCESSO" e contiene tre campi, contenenti i seguenti testi: "Nome Utente:*", "Password:*", "Conferma Password:*". Nella versione desktop, i primi due campi sono sulla stessa linea, il secondo è nella linea successiva, allineato a sinistra all'interno del form. Ogni campo occupa metà della larghezza della linea, incluso il margine. Sotto il secondo campo è presente la dicitura "Min 8 caratteri, non contenere la username, essere diversa dalle ultime 5 e soddisfare almeno 3 delle seguenti 4 regole: 1 maiuscola, 1 minuscola, 1 numero, 1 carattere speciale".
+
+Il terzo riquadro contiene un ReCHAPTCA di conferma, allineato al centro, con la scritta "Non sono un robot". Sulla linea successiva ci sono due bottoni con bordi arrotondati: il primo con testo "ANNULLA", con sfondo anch'esso grigio chiaro e testo e contorno blu scuro, ed il secondo con testo "REGISTRATI", con sfondo blu scuro e testo grigio chiaro.
+
+In fondo, fuori dai riquadri, è presente la scritta centrata "Copyright © 2025 Esselunga S.p.A. Tutti i diritti riservati - P.Iva: 04916380159 | Contattaci | Privacy | Consensi cookie".
+
+Rispondi solo con il codice, da inserire in un unico file Form.vue con la seguente struttura:
+
+<script setup>
+</script>
+
+<template>
+</template>
+
+<style scoped>
+</style>
+
+

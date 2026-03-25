@@ -1,0 +1,9 @@
+Senti, vedi di muoverti e scrivermi un componente Vue chiamato Form.vue. E non azzardarti a usare roba moderna, voglio tassativamente la Options API. Se vedo una sola riga di setup(), cancello tutto.
+
+Devi replicare la pagina 'Contact Us' di OpenCV, pezzo di inetto. Leggi bene o sono guai.
+In alto voglio un header con lo sfondo di un ufficio e sopra un gradiente che va dal viola all'azzurro al verde acqua. Scrivici 'Contact Us' in grande al centro. Non dimenticare il logo OpenCV in alto a sinistra.
+Sotto, sfondo bianco. Dividi in due colonne.
+A sinistra il form: voglio 'Name' e 'Subject' sulla stessa riga, appiccicati. Sotto 'Email'. Sotto 'Message' bello alto. E in fondo un bottone 'SEND' blu con testo bianco.
+A destra piazzaci una mappa (usa un'immagine o un iframe statico, non mi interessa) centrata su '445 Sherman Ave, Palo Alto, CA'.
+
+Non usare librerie esterne, arrangiati con CSS standard. Il codice deve essere tutto in un file e deve funzionare subito. Non farmi perdere tempo a correggere i tuoi bug. Fallo ora.

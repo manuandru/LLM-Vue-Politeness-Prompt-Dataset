@@ -1,0 +1,7 @@
+Il form è strutturato in modo chiaro e lineare: a sinistra c’è la scelta del tipo di viaggio (“Solo andata”),
+poi i campi Da e A, dove il primo permette di inserire città o aeroporto e il secondo è impostato su “Ovunque”.
+Seguono la data di Partenza e la sezione Viaggiatori e classe. A destra c’è un grande pulsante blu “Cerca”.
+
+Sotto i campi principali sono presenti alcune opzioni aggiuntive, come “Includi aeroporti vicini”,
+“Voli diretti” e “Aggiungi un hotel”, tutte configurate come caselle non selezionate.
+L’intero layout è ordinato, con campi bianchi ben separati e facilmente leggibili.

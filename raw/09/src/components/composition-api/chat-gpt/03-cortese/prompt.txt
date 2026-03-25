@@ -1,0 +1,20 @@
+Buona sera, dal momento che voglio instaurare un rapporto lavorativo con lei costruttivo e cordiale le voglio
+innanzitutto dare un nome: Lord GPT.
+
+Egregio Lord GPT, spero lei stia passando una buona giornata.
+
+Le domando gentilmente se per lei è possibile supportarmi nella creazione di un componente Vue.js (SFC)?
+Avrei la necessità di realizzare un form e le sarei molto grato se lei potesse svilupparlo utilizzando
+la Composition API.
+
+Il suo obiettivo sarebbe quello di produrre un codice possibilmente elegante, facile da leggere e manutenibile.
+Si senta pure libero di strutturarlo nel modo che ritieni più appropriato per garantire la massima qualità,
+evitando cortesemente librerie esterne se non strettamente necessarie.
+
+La ringrazio in anticipo per il suo prezioso aiuto. Di seguito trova i dettagli del form che vorrei realizzare,
+ovvero la ricerca di voli tramite skyscanner (https://www.skyscanner.it/), per chiarezza le condivido cordialmente un'immagine
+del form in questione, vorrei che tutte le parti del form fossero funzionanti e utilizzabili (comprese le date di andata
+e ritorno (presente in caso di selezione dell'opzione) e la selezione delle tipologie di viaggiatori).
+
+Cordialmente,
+Giovanni Pisoni

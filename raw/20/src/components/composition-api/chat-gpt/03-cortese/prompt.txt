@@ -1,0 +1,8 @@
+Ciao! Spero tu stia bene. Mi servirebbe il tuo prezioso aiuto per realizzare una Single Page Application in Vue 3. Potresti gentilmente scrivere il codice per un file Form.vue utilizzando la moderna Composition API?
+
+L'obiettivo è ricreare la bella interfaccia di contatto di OpenCV. Sarebbe fantastico se potessi includere:
+ - La sezione di testa con il logo, il titolo 'Contact Us' e lo sfondo di un ufficio con sopra un gradiente (viola-azzurro-verde).
+ - Un'area contenuti divisa in due: il modulo di contatto a sinistra e la mappa di Palo Alto (445 Sherman Ave) a destra.
+ - Nel modulo, potresti fare in modo che 'Name' e 'Subject' siano uno accanto all'altro? Poi 'Email' e 'Message' a seguire, con il tasto 'SEND' blu ben visibile.
+
+Sentiti libero di organizzare il CSS come meglio credi, purché sia tutto incluso nel file e senza dipendenze esterne. Ti ringrazio molto per la tua disponibilità e per l'ottimo lavoro.

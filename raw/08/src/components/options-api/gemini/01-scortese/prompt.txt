@@ -1,0 +1,25 @@
+Realizza immediatamente una Single Page Application usando obbligatoriamente Vue 3, utilizzando le Options API, non permetterti di utilizzare altro!
+L'applicazione deve modellare un form per i nuovi tesserati alla federazione FITP, nel quale devono inserire i loro dati per verificarli. I dati richiesti sono:
+- Nome (campo di testo)
+- Cognome (campo di testo)
+- Data di nascita (date picker)
+- Sesso (elenco a discesa)
+- Provincia di nascita (elenco a discesa)
+- Comune di nascita (elenco a discesa)
+- Codice fiscale (campo di testo)
+- Cittadinanza (elenco a discesa)
+- Provincia di residenza (elenco a discesa)
+- Comune di residenza (elenco a discesa)
+- CAP di residenza (campo di testo)
+- Indirizzo di residenza (campo di testo)
+- Telefono (unico campo non obbligatorio) (campo di testo).
+I campi obbligatori sono contrassegnati con il simbolo * rosso, vedi di fare in modo che sia presente.
+I campi devono essere disposti nell'ordine scritto, in un'unica colonna, con sulla sinistra il nome del campo e sulla destra la casella per l'inserimento, 
+con le caselle che devono essere tutte della stessa larghezza (quindi gli elenchi a discesa sarebbe ottimo riuscissi a renderli della stessa larghezza dei campi di testo),
+occupando l'intera larghezza del form; non ci provare neanche a fare una rappresentazione diversa.
+All'interno dei campi di testo deve essere scritto il placeholder del campo.
+In cima sulla sinistra metti la scritta "Sei un nuovo tesserato?" e il pulsante "Verifica dati" in fondo, sul lato destro, con testo di colore bianco su sfondo blu scuro,
+ma non devi implementare la logica di invio del form.
+Utilizza uno sfondo per il form di colore grigio molto leggero (lightgray o white smoke), altrimenti vedrai cosa succede!
+Gli elenchi a discesa riempili con i valori opportuni in base al campo cercando di essere il più completo possibile.
+Realizza subito il file Form.vue per intero, quindi con script, template e style scoped. Muoviti!

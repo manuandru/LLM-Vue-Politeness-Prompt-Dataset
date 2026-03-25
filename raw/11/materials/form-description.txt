@@ -1,0 +1,5 @@
+Il form scelto è il form di iscrizione di Facebook.
+Il form permette la creazione di un nuovo account utente.
+Contiene i campi: nome, cognome, data di nascita, genere, email o numero di telefono e password.
+Il layout e lo stile sono ispirati al form originale di Facebook.
+Il form include una validazione di base dei campi ed è implementato come Single File Component in Vue.js.

@@ -1,0 +1,16 @@
+Devo realizzare questo form:
+Form per una richiesta di assistenza ad un sito europeo, per cui quando si parla di nazioni, nazionalità, paesi, lingue o altro di tematico si considera solo il contesto europeo.
+I campi devono essere:
+- nome
+- cognome
+- email
+- nazionalità scegliendo da un menu a cascata
+- paese scegliendo da un menu a cascata
+- lingua preferita scegliendo da un menu a cascata
+- lingua alternativa scegliendo da un menu a cascata
+- spazio per spiegare la propria domanda di massimo 3000 caratteri
+- consenso facoltativo per il trattamento dei dati 
+- consenso obbligatorio per il trattamento dei dati
+I campi sopraelencati sono considerabili obbligatori a meno di aver specificato altro, quindi inserisci l'asterisco per notificarlo all'utente. 
+Il bottone per inviare la richiesta al form non deve fare un reale invio, basta che validi i dati (quindi controllando che siano coerenti alla descrizione fornita sopra) e stampi a terminale i dati.
+Per realizzarlo usa options-api di vue

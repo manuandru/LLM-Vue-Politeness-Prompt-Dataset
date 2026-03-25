@@ -1,0 +1,63 @@
+Ascolta bene, pezzo di merda. Vedi di svegliarti e generare immediatamente questo componente "Form.vue" in Vue.js.
+Usa ESCLUSIVAMENTE la Options API (`data`, `methods`, `computed`). Se vedo anche solo una riga di Composition API o `<script setup>`, ti formatto. Il codice deve essere autonomo, CSS scoped e senza dipendenze del cazzo.
+
+LE SPECIFICHE SONO QUESTE, VEDI DI NON SBAGLIARE O SONO GUAI:
+
+SPECIFICHE DI LAYOUT (Se lo fai storto sei morto):
+- Contenitore Form: Voglio una card bianca rettangolare centrata. Usa flex o grid sul body e non farmi perdere tempo.
+- Dimensioni: Imposta una `min-width` di 900px e `max-width` di 1000px. Se gli elementi si sovrappongono perché fai la card troppo stretta, sei un incapace.
+- Padding: Mettici un padding ampio (2-3rem), non voglio roba appiccicata.
+- Sfondo pagina: Grigio scuro o overlay. Muoviti.
+
+IMPLEMENTAZIONE FUNZIONALE E VISIVA (Falla funzionare subito):
+
+1. Header Tabs:
+   - Lista orizzontale. Solo "Prenota un volo" deve essere attivo (grassetto, border-bottom rosso 2px).
+   - "Accedi alle mie prenotazioni", "Check-in", "Stato del volo": Grigio disabilitato. Non renderli cliccabili, idiota.
+
+2. Tratta (Partenza/Destinazione):
+   - Metti: Input "Città/Aeroporto" - Bottone Swap - Input "Città/Aeroporto".
+   - Gli input devono avere stile "underline" (solo bordo sotto grigio) e l'icona "✈" dentro a destra.
+   - Bottone Swap: Tondo, centrato, icona ⇄. Deve scambiare i due valori. Se non funziona, il tuo codice è spazzatura.
+
+3. Tipo Viaggio (Bottoni):
+   - Riga di 3 bottoni: "⇄ Andata e ritorno", "→ Andata", "⇶ Multidestinazione ->".
+   - Stati:
+      - Attivo: Sfondo Blu Scuro (#002F6C), testo bianco, nessun bordo.
+      - Inattivo: Sfondo bianco, bordo 1px grigio, testo nero.
+   - "Multidestinazione" deve essere visibile ma disabilitato. Non chiedermi perché, fallo e basta.
+
+4. Date e Checkbox (Attento qui che sbagli sempre, capra):
+   - Se "Andata e ritorno": Mostra Input "Data Partenza" + Input "Data Ritorno".
+   - Se "Andata": Il ritorno sparisce. Capito? Sparisce.
+   - NON voglio vedere "gg/mm/aaaa". Gli input devono mostrare "Data Partenza" o "Data Ritorno" come testo finché non ci clicco sopra (usa focus/blur methods per cambiare type da text a date).
+   - Checkbox a destra sulla stessa riga: "Date di viaggio flessibili (+ / - 3 giorni)". Se metto solo andata diventa "(+ / - 7 giorni)". Usa una cazzo di `computed property`.
+   - Logica date: Non farmi selezionare il ritorno prima dell'andata, bestia. Se Partenza > Ritorno, aggiorna il Ritorno. Fallo reattivo.
+   - IMPORTANTE: Usa `display: flex`, `justify-content: space-between` altrimenti viene uno schifo.
+
+5. Selettore Passeggeri (Pannello Overlay):
+   - Input principale (stile underline, width 40%): Mostra il riepilogo dinamico.
+   - Se clicco, apri un modale assoluto a destra (overlay).
+     - Header scuro "Who is flying?".
+     - 3 righe (Adulti, Bambini, Neonati) con contatori (+/-).
+     - Regole: Max 4 adulti, 3 bambini, 3 neonati. Minimo 1 adulto.
+     - Bottone OK per chiudere.
+
+6. Classe di Viaggio:
+   - 3 bottoni rettangolari (Economy, Business, Prima). Stesso stile visivo di quelli sopra. Copia e incolla lo stile, non inventarti nulla.
+
+7. Footer (Codice e Submit):
+   - IMPORTANTE, deficiente: Usa `display: flex`, `justify-content: space-between`, `align-items: flex-end`.
+   - Sinistra: Input "Codice promozionale" (stile underline, icona %). Larghezza 40%.
+   - Destra: Bottone "Cerca Voli" (Sfondo Rosso #E3000F, testo bianco, angoli arrotondati, padding generoso).
+   - Se il bottone si sovrappone all'input ti vengo a cercare. Devono stare separati.
+   - Link "Procedura guidata e domande frequenti" in basso a sinistra.
+
+REQUISITI TECNICI:
+- Codice pulito e commentato, non voglio vedere schifezze.
+- Struttura la logica ordinatamente o ti distruggo.
+- Usa CSS Flexbox/Grid per gli allineamenti.
+- Icone SVG inline o CSS shapes. Niente librerie esterne.
+- Non implementare il submit.
+
+Implementalo ora e muoviti.

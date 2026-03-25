@@ -1,0 +1,11 @@
+Genera una Single Page Application in Vue utilizzando Options API. Il codice deve essere chiaro e facile da comprendere.
+Devi implementare un form con titolo "Richiesta assistenza". Cerca di mantenere lo stile il più coerente e leggibile possibile.
+Il form deve essere diviso in 2 parti distinte: 2 box con sfondo grigio (con bordo) ognuna contenente il titolo e una box con sfondo bianco contenente i campi.
+Le 2 parti sono:
+- "Richiedente", che contiene 3 campi: "Nome", "Cognome", "Email";
+- "Richiesta", che contiene 3 campi: "Categoria di servizio", "Servizio" e "Dettagli". In particolare, il campo "Categoria di servizio" presenta 2 opzioni "Ambiente" e "Autorizzazioni", che condizionano il campo "Servizio" alle opzioni "Istituzione colonia felina", "Autorizzazione paesaggistica semplificata" per "Ambiente", e "Accesso agli atti", "Valutazione preventiva", "Permesso di costruire" per "Autorizzazioni". Il campo "Dettagli" invece è una casella di testo con massimo 600 caratteri (il numero massimo di caratteri deve essere visibile all'utente).
+Per ogni campo dai indicazioni come "Inserisci il tuo nome".
+Successivamente deve contenere la frase: "Per i dettagli sul trattamento dei dati personali consulta l'informativa sulla privacy.". Sotto a questa ci deve essere una check box con accanto la dicitura "Ho letto e compreso l'informativa sulla privacy".
+Nota: tutti i campi (compresa la check box) sono obbligatori, pertando devono essere contrassegnati da *.
+Infine, deve contenere il pulsante "Invia" sulla destra, di color marrone chiaro.
+Presentami un file Form.vue con all'interno il codice necessario, accompagnato da eventuali altri file qualora lo ritenessi necessario.

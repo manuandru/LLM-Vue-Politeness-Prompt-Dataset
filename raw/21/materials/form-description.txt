@@ -1,0 +1,4 @@
+Il link fa riferimento alla pagina dell'assistenza clienti del sito Reddit. 
+In questo caso viene preso in analisi il caso in cui si voglia richiedere assistenza per il proprio account. 
+Il form richiede, quindi, di inserire: la propria mail, il tipo di problema fra un gruppo predefinito e ulteriori 
+dettagli come una descrizione testuale o un file da allegare.

@@ -1,0 +1,23 @@
+1. Dati Anagrafici e Contatti
+ - Nome/Cognome: Campi di testo (obbligatori).
+ - Email: Input tipo email con validazione sintattica.
+ - Telefono: Input tipo tel.
+ - Codice Fiscale: Campo di testo con validazione (16 caratteri alfanumerici).
+ - Indirizzo Completo: Blocchi di testo per Indirizzo, Comune, Provincia e Regione; input numerici per Civico e CAP (5 cifre).
+ - Paese: Menu a tendina (Select) o campo di testo predefinito.
+
+2. Documentazione e Salute
+ - Visita Medica: Menu a tendina (Agonistica, Non agonistica, Non richiesta) con relativo campo date per la scadenza.
+ - Tessera Sanitaria: Campo alfanumerico per il numero identificativo.
+ - Documento d'Identità: Menu a tendina per la tipologia (Patente, CI, Passaporto), campo di testo per il numero e campo date per la scadenza.
+ - Note Mediche: Campi di testo aperti per Allergie e Intolleranze.
+ - Foto: Input tipo file per l'upload dell'immagine profilo.
+
+3. Dati Tecnici e Amministrazione
+ - Inquadramento: Menu a tendina per il "Gruppo" (da Amministrazione a Maestri) e la "Specialità" tecnica.
+ - Dati Fisici: Input numerici per Altezza (cm), Peso (kg) e Numero scarpa; menu a tendina per Taglia pantaloni (XS-XXL).
+ - Info Squadra: Input numerico per Numero di maglia e campo date per la Decorrenza.
+ - Opzioni Sociali: Checkbox per "Agonistica" e "Fratelli/Sorelle iscritti".
+ - Didattica: Campo di testo per la Scuola frequentata.
+ - Contabilità: Input numerico per il "Credito" e menu a tendina (o radio button) per la selezione della "Tariffa" applicata.
+ - Note: Area di testo (Textarea) per note personali aggiuntive.

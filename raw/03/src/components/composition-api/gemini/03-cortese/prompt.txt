@@ -1,0 +1,46 @@
+Buongiorno, spero che tu stia bene.
+
+Potresti gentilmente assistermi nella creazione di un Single-File Component in Vue.js denominato "Form.vue"?
+Ti chiederei la cortesia di utilizzare esclusivamente la Composition API con <script setup>. Per favore, assicurati che il codice sia completamente autonomo, contenuto in un unico file, con CSS scoped e senza alcuna dipendenza da librerie esterne.
+
+Sarei felice se potessi strutturare il layout seguendo queste indicazioni di stile e funzionalità:
+
+Specifiche di Layout e Struttura:
+Per il contenitore principale, ti pregherei di realizzare una card rettangolare bianca, centrata nella viewport (utilizzando preferibilmente flex o grid sul body). Affinché gli elementi orizzontali non si sovrappongano, potresti gentilmente impostare una `min-width` di almeno 900px e una `max-width` di 1000px? Ti chiederei anche di applicare un ampio padding interno (es. 2rem o 3rem) e di impostare lo sfondo della pagina su grigio scuro o overlay per risaltare la card.
+
+Dettagli Funzionali e Visivi:
+
+1.  Header Tabs:
+    Potresti creare una lista orizzontale in alto? Ti prego di rendere attiva solo la voce "Prenota un volo" (con testo nero in grassetto e una sottolineatura rossa di 2px), mentre le altre voci ("Accedi alle mie prenotazioni", "Check-in", "Stato del volo") dovrebbero apparire come testo grigio disabilitato.
+
+2.  Tratta (Partenza/Destinazione):
+    Ti chiederei di disporre sulla stessa riga: l'input "Città/Aeroporto", un bottone per lo "Swap" e il secondo input "Città/Aeroporto".
+    Per gli input, saresti così gentile da applicare uno stile "underline" (solo bordo inferiore grigio) e inserire al loro interno un'icona "✈" allineata a destra? Il bottone Swap dovrebbe essere circolare, centrato tra i due input, con un'icona "⇄" e funzionante per scambiare i valori.
+
+3.  Tipo di Viaggio:
+    Ti pregherei di realizzare una riga con 3 bottoni: "⇄ Andata e ritorno", "→ Andata" e "⇶ Multidestinazione ->".
+    Per lo stile, ti chiederei di differenziare lo stato Attivo (Sfondo Blu Scuro #002F6C, testo bianco, nessun bordo) da quello Inattivo (Sfondo bianco, bordo sottile grigio, testo nero). L'opzione "Multidestinazione" dovrebbe essere visibile ma disabilitata.
+
+4.  Date e Checkbox:
+    La logica qui è molto importante. Se è selezionato "Andata e ritorno", potresti mostrare sia "Data Partenza" che "Data Ritorno"? Se invece è selezionato "Andata", ti prego di nascondere la data di ritorno.
+    Per gli input delle date, ti sarei grato se potessi fare in modo che mostrino il testo "Data Partenza" e "Data Ritorno" (anziché la maschera gg/mm/aaaa) finché non vengono selezionati, mantenendo lo stesso stile "underline" degli altri campi.
+    Sulla stessa riga, all'estrema destra, potresti posizionare il checkbox? Il testo dovrebbe cambiare dinamicamente da "Date di viaggio flessibili (+ / - 3 giorni)" a "(+ / - 7 giorni)" se si seleziona solo l'andata.
+    Ti prego inoltre di gestire la validazione: la Data Ritorno non deve essere antecedente alla Partenza.
+
+5.  Selettore Passeggeri:
+    Ti chiederei di implementare un input principale (stile underline, larghezza fissa es. 40%) che mostri il riepilogo aggiornato.
+    Al click su questo campo, sarebbe ottimo se si aprisse un pannello modale/popover (assoluto, a destra). Questo pannello dovrebbe avere un header scuro "Who is flying?", tre righe con contatori per Adulti (min 1, max 4), Bambini (max 3) e Neonati (max 3), e un bottone "OK" per confermare.
+
+6.  Classe di Viaggio:
+    Potresti inserire 3 bottoni rettangolari affiancati (Economy, Business, Prima) mantenendo lo stesso stile visuale dei bottoni "Tipo Viaggio"?
+
+7.  Footer:
+    Per questa sezione, ti raccomando di usare `display: flex` con `justify-content: space-between` e `align-items: flex-end` per evitare problemi di layout.
+    A sinistra, ti prego di inserire l'input "Codice promozionale" (stile underline, con icona "%").
+    A destra, il bottone "Cerca Voli" (Sfondo Rosso #E3000F, testo bianco, angoli arrotondati). Ti prego di assicurarti che siano ben distanziati.
+    Infine, potresti aggiungere il link "Procedura guidata e domande frequenti" in basso a sinistra?
+
+Requisiti Tecnici:
+Ti sarei davvero grato se potessi scrivere un codice pulito e ben commentato, utilizzando CSS Flexbox o Grid per gestire gli allineamenti in modo robusto. Per le icone, sentiti libero di usare SVG inline o forme CSS. Non è necessario implementare la logica reale di invio del form.
+
+Grazie infinite per il tuo prezioso aiuto e per il tempo dedicato a questa implementazione!

@@ -1,0 +1,11 @@
+Senti, mi serve un file Form.vue adesso. Non ho tempo da perdere, quindi vedi di farlo giusto alla prima.
+Usa la Options API di Vue.js. Non voglio vedere <script setup> o roba nuova, attieniti al classico.
+Niente librerie esterne o stili inutili, usa solo HTML/Vue standard. Non implementare il submit, mi serve solo la struttura e il binding dei dati.
+
+Ecco i campi che devi inserire, e vedi di non dimenticartene nessuno:
+
+1. ANAGRAFICA: Nome, Cognome (obbligatori), Email (valida la sintassi), Telefono, Codice Fiscale (16 char), Indirizzo completo (Via, Comune, Provincia, Regione, Civico numerico, CAP 5 cifre), Paese (select).
+2. DOCUMENTI: Visita Medica (Select: Agonistica, Non agonistica, No) con data scadenza. Tessera sanitaria (ID). Documento identità (Select: Patente, CI, Passaporto) con numero e scadenza. Note mediche (Allergie/Intolleranze). Foto profilo (file input).
+3. TECNICA: Inquadramento (Select Gruppo e Specialità). Dati fisici: Altezza cm, Peso kg, Scarpa (numerici), Pantaloni (Select XS-XXL). Squadra: Numero maglia, Data decorrenza. Checkbox per "Agonistica" e "Fratelli iscritti". Scuola frequentata. Contabilità: Credito (num) e Tariffa (select). Note aggiuntive (textarea).
+
+Muoviti.

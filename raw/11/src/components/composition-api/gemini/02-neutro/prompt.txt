@@ -1,0 +1,1 @@
+vorrei un forum come nell'immagine in vue js in una single page application utilizzando la composition API, il codice deve essere facile e chiaro da capire

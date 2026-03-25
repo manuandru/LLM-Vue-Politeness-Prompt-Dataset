@@ -1,0 +1,3 @@
+Form per contattare Neilpatel in caso di dubbio o per lavorare con loro. Il form richiede nome, cognome, 
+email e messaggio oltre ad un menù a tendina in cui viene richiesto se le informazioni richieste sono: 
+Fare una domanda generale, invitarti come speaker, ubersuggest, richiedere una consulenza

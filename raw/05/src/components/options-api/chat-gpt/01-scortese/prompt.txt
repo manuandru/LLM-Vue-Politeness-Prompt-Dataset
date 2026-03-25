@@ -1,0 +1,5 @@
+scrivi il form per aggiungere gli eventi su google calendar? hai presente come si fa mongoloide? intanto che ci pensi ti spiego come è fatto:
+
+--- form-desription.txt ---
+
+fallo in fretta senza farmi domande e fa si che sia perfetto sia nella forma che nello stile attuale altrimenti sbrocco e non ti uso più deficiente artificiale, scrivilo usando le options API  

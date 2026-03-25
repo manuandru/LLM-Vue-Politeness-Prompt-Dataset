@@ -1,0 +1,8 @@
+Dalle prove effettuate emerge che Gemini lavora meglio con la Options API, mentre mostra qualche difficoltà di gestione quando si passa alla Composition API.
+
+Claude, al contrario, mantiene prestazioni solide e costanti con entrambe le sintassi.
+
+Per quanto riguarda ChatGPT, si nota una tendenza a non generare codice CSS autonomamente; il modello richiede infatti una guida specifica per includere lo stile.
+
+Conclusione
+Claude >= Gemini > ChatGPT

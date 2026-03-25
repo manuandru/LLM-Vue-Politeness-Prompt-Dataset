@@ -1,0 +1,5 @@
+Ciao! Potresti aiutarmi ad implementare una Single Page Application in Vue 3 utilizzando le Composition API? Magari 
+utilizzando codice semplice e chiaro. Il form che vorrei che realizzassi è quello dell'immagine che ti ho inviato. 
+Per favore utilizza solo componenti base di Vue, non utiizzare librerie esterne. Concentrati sulla struttura del form, 
+non è necessario che implementi anche la logica di invio del form. Crea un unico file Form.vue, grazie dell'aiuto!
+Se non sono stata chiara nelle istruzioni e hai qualche dubbio, non farti problemi a chiedere.

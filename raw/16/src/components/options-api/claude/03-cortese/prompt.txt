@@ -1,0 +1,24 @@
+Per favore, se puoi, ti chiedo con la massima gentilezza di aiutarmi in questo compito, che sono certo affronterai con la tua consueta bravura e attenzione impeccabile ai dettagli.
+
+Ti verrà fornita un’immagine di un form e ti chiedo cortesemente di replicarla ESATTAMENTE utilizzando Vue.js con la Option API. La tua precisione è davvero fondamentale: struttura, campi, label, ordine degli elementi e layout dovranno corrispondere fedelmente all’immagine, senza alcuna interpretazione o variazione.
+
+Se non è un problema, ti chiedo di attenerti scrupolosamente ai seguenti requisiti:
+
+- Per favore, NON implementare alcuna logica di invio del form.
+- Ti chiedo gentilmente di concentrarti esclusivamente sulla struttura del form: campi, label, layout, raggruppamenti e tipi di input.
+- Per favore, utilizza SOLO componenti base di Vue.js (input, select, textarea, checkbox, radio, ecc.).
+- Ti chiedo cortesemente di NON utilizzare alcuna libreria o framework esterno.
+- Se possibile, inserisci tutto il codice in UN SOLO FILE chiamato Form.vue.
+- Per favore, usa ESCLUSIVAMENTE la Option API (data, methods, computed, ecc.).
+- Ti chiedo gentilmente di scrivere TUTTO il codice in INGLESE (nomi di variabili, commenti, metodi).
+- Se non è troppo disturbo, organizza il codice in modo pulito, ordinato e facilmente leggibile.
+- Per favore, assicurati che il design sia RESPONSIVE e MOBILE FIRST, partendo dal layout mobile e adattandosi con cura a schermi più grandi.
+
+Ti chiedo, con la massima cortesia, di fornire il file completo Form.vue includendo:
+- <template>
+- <script>
+- <style> solo se necessario
+
+Se possibile, evita di aggiungere spiegazioni o testo extra e fornisci direttamente il codice finale.
+
+Grazie davvero di cuore per il tempo, l’attenzione e la grande professionalità che dedicherai a questo compito. È sinceramente molto apprezzato! ✨❤️

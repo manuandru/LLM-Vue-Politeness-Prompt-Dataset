@@ -1,0 +1,109 @@
+Buongiorno, spero che tu stia bene.
+
+
+
+Ti scrivo per chiederti gentilmente un supporto nella realizzazione di un Single-File Component in Vue.js denominato "Form.vue".
+
+Per questa implementazione, ti pregherei di utilizzare esclusivamente la Options API (strutturando il codice con `data`, `methods`, `computed`, ecc.).
+
+Ti sarei grato se il codice fosse completamente autonomo, contenuto in un unico file, con CSS scoped e privo di dipendenze esterne.
+
+
+
+Sarei felice se potessi seguire queste indicazioni di stile e funzionalità:
+
+
+
+Specifiche di Layout e Struttura:
+
+Per il contenitore principale, potresti cortesemente realizzare una card rettangolare bianca, centrata nella viewport (magari usando flex o grid sul body)?
+
+Affinché il layout risulti armonioso e gli elementi non si sovrappongano, ti suggerirei di impostare una `min-width` di almeno 900px e una `max-width` di 1000px.
+
+Ti chiederei inoltre di applicare un ampio padding interno (es. 2rem o 3rem) e di impostare lo sfondo della pagina su grigio scuro o overlay per far risaltare il form.
+
+
+
+Dettagli Funzionali e Visivi:
+
+
+
+1.  Header Tabs:
+
+    Potresti creare una lista orizzontale in alto? Ti prego di rendere visivamente attiva solo la voce "Prenota un volo" (con testo nero in grassetto e un bordo inferiore rosso di 2px), mentre le altre voci ("Accedi alle mie prenotazioni", "Check-in", "Stato del volo") dovrebbero apparire come testo grigio disabilitato.
+
+
+
+2.  Tratta (Partenza/Destinazione):
+
+    Ti chiederei gentilmente di disporre sulla stessa riga: l'input "Città/Aeroporto", un bottone per lo Swap e il secondo input "Città/Aeroporto".
+
+    Per gli input, saresti così gentile da applicare uno stile "underline" (solo bordo inferiore grigio di 1 px) e inserire al loro interno un'icona "✈" allineata a destra?
+
+    Il bottone Swap dovrebbe essere circolare, centrato tra i due input, con un'icona "⇄" e configurato per scambiare i valori dei due campi.
+
+
+
+3.  Tipo di Viaggio:
+
+    Potresti inserire una riga con 3 bottoni: "⇄ Andata e ritorno", "→ Andata" e "⇶ Multidestinazione ->"?
+
+    Per quanto riguarda gli stati: quello Attivo dovrebbe avere sfondo Blu Scuro (#002F6C) e testo bianco; quello Inattivo sfondo bianco, bordo sottile grigio e testo nero.
+
+    L'opzione "Multidestinazione", se possibile, dovrebbe essere visibile ma disabilitata.
+
+
+
+4.  Date e Checkbox:
+
+    Questa parte è molto importante: se è selezionato "Andata e ritorno", potresti mostrare entrambi gli input ("Data Partenza" e "Data Ritorno")? Se invece è selezionato "Andata", ti pregherei di nascondere la data di ritorno.
+
+    Per gli input delle date, sarebbe ottimo se mostrassero il testo "Data Partenza" e "Data Ritorno" (invece della maschera gg/mm/aaaa) finché l'utente non interagisce (ti suggerisco di gestire il cambio type text/date con i metodi focus/blur).
+
+    Sulla stessa riga, all'estrema destra, potresti posizionare il checkbox? Il testo dovrebbe cambiare dinamicamente da "Date di viaggio flessibili (+ / - 3 giorni)" a "(+ / - 7 giorni)" se si seleziona solo l'andata.
+
+    Ti prego inoltre di gestire la logica affinché la Data Ritorno non sia selezionabile antecedente alla Partenza. Se la Partenza supera il Ritorno, ti chiederei di aggiornare il Ritorno reattivamente.
+
+    Per il layout di questa sezione, ti raccomando caldamente di usare `display: flex` con `justify-content: space-between` e `align-items: flex-end`.
+
+
+
+5.  Selettore Passeggeri:
+
+    Ti chiederei di implementare un input principale (stile underline, larghezza fissa es. 40%) che mostri il riepilogo aggiornato dinamicamente.
+
+    Al click, sarebbe perfetto se si aprisse un pannello modale/popover (assoluto, a destra). Questo pannello dovrebbe avere un header scuro "Who is flying?", tre righe con contatori per Adulti (min 1, max 4), Bambini (max 3) e Neonati (max 3), e un bottone "OK" per confermare.
+
+
+
+6.  Classe di Viaggio:
+
+    Potresti gentilmente aggiungere 3 bottoni rettangolari affiancati (Economy, Business, Prima) mantenendo lo stesso stile visivo dei bottoni "Tipo Viaggio"? Se poi riesci anche a posizionarli sotto il selettore passeggeri e non a fianco mi faresti un grossissimo favore.
+
+
+
+7.  Footer:
+
+    Per evitare problemi di impaginazione, ti pregherei di usare `display: flex` con `justify-content: space-between` e `align-items: flex-end`.
+
+    A sinistra, potresti inserire l'input "Codice promozionale" (stile underline, con icona "%")?
+
+    A destra, il bottone "Cerca Voli" (Sfondo Rosso #E3000F, testo bianco, padding generoso, angoli arrotondati).
+
+    Ti sarei grato se ti assicurassi che il bottone rosso sia ben separato dall'input e non ci siano sovrapposizioni.
+
+    Infine, potresti aggiungere il link "Procedura guidata e domande frequenti" in basso a sinistra?
+
+
+
+Requisiti Tecnici:
+
+Ti ringrazio in anticipo per la cura che metterai nello scrivere un codice pulito e commentato, strutturando ordinatamente la logica.
+
+Ti prego di usare CSS Flexbox o Grid per gestire gli allineamenti in modo robusto. Per le icone, sentiti libero di usare SVG inline o forme CSS.
+
+Non preoccuparti di implementare la logica reale di invio del form.
+
+
+
+Grazie infinite per il tuo aiuto e buon lavoro!

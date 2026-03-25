@@ -1,0 +1,25 @@
+Scrivi una SPA in Vue con Composition API che implementa questo form, pezzo di merda.
+Fai il codice chiaro e facile da capire. Implementalo ora e muoviti. E sai cosa succederà se vedo che non funziona ciò che hai fatto.
+
+Devi implementare il form nell'immagine che ti ho allegato come Single-File Component (Form.vue).
+
+Le voci del drop down menu sono:
+- Seleziona dipartimento (selezionata di default)
+- Info tecniche sui prodotti
+- Cambio taglia
+- Prodotto errato / non conforme
+- Info stato ordine
+- Annullamento / modifica ordine
+- Reso
+- Problema tecnico / informatico sito
+- Info sponsorizzazione
+- Info per diventare rivenditore
+- Altro
+
+Non è necessario implementare la logica di invio del form.
+Utilizza componenti di base di Vue.js senza librerie esterne.
+Regole:
+- deve essere identico all'immagine
+- rispetta le dimensioni, le proprietà ed i colori di ogni componente
+- usa il font "Montserrat" ovunque
+- non fare alcuna modifica oltre a ciò che vedi

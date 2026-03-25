@@ -1,0 +1,5 @@
+per favore implementa il seguente form per google calendar in una SPA co options API, il form è fatto così:
+
+--- form-description.txt ---
+
+quando hai tempo, senza fretta :) non dimenticare di usare le best practice della composition API. Spero che tu stia bene e che sia una bella giornata!

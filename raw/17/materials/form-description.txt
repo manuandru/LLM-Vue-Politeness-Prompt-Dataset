@@ -1,0 +1,6 @@
+Il form è un sistema di data-entry strutturato per il tesseramento e la profilazione degli utenti di una società sportiva.
+
+Il modulo è organizzato in tre macro-sezioni:
+- Anagrafica e Contatti: per l'identificazione e la reperibilità dell'iscritto.
+- Compliance Sanitaria e Documentale: per il monitoraggio delle scadenze legali (visite mediche) e la gestione della sicurezza (allergie/documenti).
+- Logistica e Amministrazione: per la classificazione tecnica (gruppi, specialità), la gestione del kit sportivo (taglie) e l'assegnazione dei profili tariffari.

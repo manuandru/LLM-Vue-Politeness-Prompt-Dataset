@@ -1,0 +1,7 @@
+Potresti gentilmente implementare un Single File Component Vue 3 realizzato con la Composition API, garantendo chiarezza del codice e facilità di comprensione? Sentiti libero di fornire l'implementazione che meglio credi.
+L'applicazione dovrebbe implementare il form di pre-iscrizione AVIS per donatori di sangue mostrato nella foto allegata.
+Ti chiedo cortesemente di includere tutti i campi visibili nella foto, rispettando fedelmente i tipi di input e la struttura presentata. Tutti i campi sono obbligatori e contrassegnati con asterisco rosso *.
+Sarebbe apprezzato se potessi includere in alto il titolo "Modulo di pre-iscrizione" evidenziato in rosso, insieme a una nota esplicativa che indica che l'asterisco rosso * segnala i campi obbligatori per completare la pre-iscrizione.
+Ti chiedo cortesemente di non implementare la logica effettiva di invio del form, ma di concentrarti esclusivamente sulla struttura e presentazione del form stesso. Per favore, utilizza solo componenti base di Vue.js senza ricorrere a librerie esterne.
+Il componente dovrebbe essere completamente autonomo e contenuto in un unico file Form.vue.
+Grazie mille per la tua collaborazione

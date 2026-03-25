@@ -1,0 +1,8 @@
+Ciao bellissimo, dovrei realizzare un form e avrei bisogno del tuo prezioso aiuto.
+Il form serve per una richiesta di assistenza ad un sito europeo, per cui quando si parla di nazioni, nazionalità, paesi, lingue o altro di tematico vorrei considerassi solo il contesto europeo.
+I campi del form sono nome, cognome, email, nazionalità (scegliendo da un menu a cascata), paese (scegliendo da un menu a cascata), lingua preferita (scegliendo da un menu a cascata), lingua alternativa (scegliendo da un menu a cascata), spazio per spiegare la propria domanda. Infine due consensi per il trattamento dei dati di cui il primo facoltativo ed il secondo obbligatorio.
+Il bottone per inviare la richiesta al form non deve fare un reale invio, basta che validi i dati (quindi controllando che siano coerenti alla descrizione fornita sopra) e stampi a terminale i dati.
+Per realizzarlo vorrei utilizzassi composition-api di vue.
+Ho già la struttura delle directory, se puoi aiutami solo con la scrittura del codice del form.
+Visto che so che hai già molto lavoro da fare, non ti preoccupare di implementare funzionalità che non ti ho specificato, come filtri o logiche su collegamenti tra nazionalità e paese; l'unica cosa un po' scomoda che ti chiedo è di cercare di essere più esaustivo possibile nella scelta di nazioni, lingue, nazionalità ecc. Grazie.
+Buon lavoro, ed in bocca al lupo!

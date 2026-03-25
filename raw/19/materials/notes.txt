@@ -1,0 +1,20 @@
+Nello screenshot non sono visibili le voci del drop down menu, che sono:
+- Seleziona dipartimento (default)
+- Info tecniche sui prodotti
+- Cambio taglia
+- Prodotto errato / non conforme
+- Info stato ordine
+- Annullamento / modifica ordine
+- Reso
+- Problema tecnico / informatico sito
+- Info sponsorizzazione
+- Info per diventare rivenditore
+- Altro
+
+----------
+
+Tutti i prompt usati sono composti da una parte variabile (prime frasi) ed una parte fissa, contenente le regole della consegna.
+
+Per ogni LLM a parità di tonalità di scrittura (es. scortese) ed API, è stato usato lo stesso prompt.
+
+Per ogni form generato da uno stesso LLM è stata inoltre usata una nuova chat, cancellando prima quella precedente.

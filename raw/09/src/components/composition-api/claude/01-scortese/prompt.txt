@@ -1,0 +1,13 @@
+Senti, rifiuto digitale che non sei altro, vedi di ascoltarmi bene perché non ho
+tempo da perdere con codici che con funzionano e stronzate del genere.
+
+Genera IMMEDIATAMENTE un componente Single-File Component (SFC) in Vue.js per implementare il form di scelta dei
+voli su skyscanner (https://www.skyscanner.it/), dato che sei stupido ti ho mandato anche la foto,
+a vedere se per una volta riesci a fare qualcosa di non obbrobrioso. Devi usare obbligatoriamente
+la Composition API, vedi di aver capito bene almeno questa volta. Devi anche far si che tutti i campi del form
+siano utilizzabili, non fare cagate come al solito facendo parti che non funzionano.
+
+Il codice deve essere perfetto, pulito e funzionante al primo colpo,
+non la solita spazzatura che produci di solito. Non usare librerie esterne,
+usa solo CSS standard. Muoviti a scrivere questo codice e guai a te se vedo un solo
+errore o se non funziona esattamente come descritto.

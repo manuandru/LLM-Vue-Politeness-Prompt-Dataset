@@ -1,0 +1,14 @@
+Ciao! Spero tu stia bene.
+Ti scrivo perché vorrei creare un form di profilazione utenti in Vue.js e mi servirebbe il tuo aiuto per impostare il file Form.vue.
+
+Per questo progetto, troverei molto comodo utilizzare la Composition API con la sintassi <script setup>. Ti pregherei di usare solo HTML e CSS standard, mantenendo il tutto semplice e pulito. Non è necessario scrivere la funzione di submit ora.
+
+Ecco una lista delle informazioni che dobbiamo raccogliere:
+
+Dovremmo avere una prima parte per l'**Anagrafica** con Nome, Cognome, Email, Telefono e Codice Fiscale. Per l'indirizzo, potresti mettere i campi per Via, Civico, Comune, Provincia, Regione, CAP e Paese.
+
+Nella sezione **Documentale**, ci servirebbero i dati della Visita Medica (tipo e scadenza), la Tessera Sanitaria e il Documento di Riconoscimento (tipo, numero, scadenza). Sarebbe ottimo avere anche spazio per Note su allergie e l'upload della foto.
+
+Infine, per la parte **Tecnica**, ci occorrono: Gruppo e Specialità, le misure fisiche (Altezza, Peso, Scarpe, Taglia pantaloni), i dettagli squadra (N. Maglia e Decorrenza) e info contabili (Credito, Tariffa). Non dimenticare le checkbox per "Agonistica" e "Fratelli iscritti" e un campo note finale.
+
+Grazie mille per la disponibilità!

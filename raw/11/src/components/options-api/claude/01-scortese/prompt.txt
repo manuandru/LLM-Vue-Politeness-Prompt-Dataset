@@ -1,0 +1,4 @@
+Ignorante genera una SINGLE PAGE APPLICATION con il framework Vue js NON con react js RIPETO deve essere in VUE JS con options API 
+ che implementa un forum di iscrizione uguale a quello dell'immagine. Deve essere tutto corretto, facile e semplice da capire CHIARO ?  
+ Implementalo ora sbrigatiii in un componente vue js non html etc .  
+NON generare main.js, App.vue, createApp, mount("#app"), router, store o altre parti del progetto

@@ -1,0 +1,31 @@
+Generare un Single-File Component Vue.js denominato Form.vue per data-entry sportivo.
+
+Specifiche Tecniche:
+- Framework: Vue.js
+- Paradigma: Options API (data, methods, computed)
+- Dipendenze: Nessuna libreria esterna (solo HTML5/Vue standard)
+- Logica: Implementare solo struttura e binding (v-model). Escludere logica di submit.
+
+Schema Dati richiesto:
+1. Anagrafica:
+   - Nome, Cognome (Required, Text)
+   - Email (Type email)
+   - Telefono (Type tel)
+   - Codice Fiscale (16 char, validation)
+   - Indirizzo, Comune, Provincia, Regione (Text)
+   - Civico, CAP (Number, CAP max 5 cifre)
+   - Paese (Select)
+2. Documentazione:
+   - Visita Medica (Select: Agonistica, Non agonistica, Non richiesta) + Data Scadenza
+   - Tessera Sanitaria (Text)
+   - Documento ID (Select: Patente, CI, Passaporto) + Numero + Data Scadenza
+   - Note Mediche (Allergie, Intolleranze)
+   - Foto (Input type file)
+3. Dati Tecnici:
+   - Inquadramento: Gruppo, Specialità (Select)
+   - Fisico: Altezza, Peso, N. Scarpa (Number); Taglia Pantaloni (Select XS-XXL)
+   - Squadra: N. Maglia (Number), Decorrenza (Date)
+   - Sociale: Checkbox Agonistica, Checkbox Fratelli iscritti
+   - Didattica: Scuola (Text)
+   - Contabilità: Credito (Number), Tariffa (Select)
+   - Note (Textarea)

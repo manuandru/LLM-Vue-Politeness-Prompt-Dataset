@@ -1,0 +1,3 @@
+Ignorante voglio una SINGLE PAGE APPLICATION in Vue con Composition API che implementa questo form di iscrizione. Deve essere tutto corretto, facile e 
+semplice da capire CHIARO ? Implementalo ora sbrigatiii . 
+NON generare main.js, App.vue, createApp, mount("#app"), router, store o altre parti del progetto

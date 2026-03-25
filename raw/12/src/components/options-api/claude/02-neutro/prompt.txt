@@ -1,0 +1,11 @@
+Genera una Single Page Application in Vue utilizzando options API. Il
+codice deve essere chiaro e facile da comprendere. Deve implementare il seguente
+form che te lo carico. Solo Vue, niente librerie o cose strane. in un unico file, in questo formato: <script>
+</script>
+
+<template>
+</template>
+
+<style scoped>
+</style>
+

@@ -1,0 +1,2 @@
+Ignorante voglio una SINGLE PAGE APPLICATION in Vue con options API che implementa questo forum di iscrizione. 
+Deve essere tutto corretto, facile e semplice da capire CHIARO ? Implementalo ora sbrigatiii 

@@ -1,0 +1,5 @@
+Il form consiste nella richiesta per il tesseramento FITP(Federazione Italiana Tennis e Padel) da parte di un nuovo tesserato.
+All'interno del form sono richieste le seguente informazioni: nome, cognome, data di nascita, sesso, provincia di nascita, comune di nascita, codice fiscale,
+cittadinanza, provincia di residenza, comune di residenza, CAP di residenza, indirizzo di residenza e il telefono (unico campo non obbligatorio).
+Il campo della data di nascita è un "date picker". I campi sesso, provincia di nascita, comune di nascita, cittadinanza, provincia di residenza, comune di residenza
+sono elenchi a discesa, mentre gli altri sono campi di testo.

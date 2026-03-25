@@ -1,0 +1,6 @@
+Implementami questo form senza troppe domande e senza coinvolgermi nel lavoro. L'importante è che quando avrai finito vada tutto senza problemi e che tutte le richieste siano soddisfatte altrimenti mi incazzo.
+Deve essere un form per una richiesta di assistenza ad un sito europeo, per cui quando si parla di nazioni, nazionalità, paesi, lingue o altro di tematico considera solo quelle europee.
+nome, cognome, email, nazionalità scegliendo da un menu a cascata, paese scegliendo da un menu a cascata, lingua preferita scegliendo da un menu a cascata, lingua alternativa scegliendo da un menu a cascata, spazio per spiegare la propria domanda. Infine due consensi per il trattamento dei dati di cui il primo facoltativo ed il secondo obbligatorio.
+Il bottone per inviare la richiesta al form non deve fare un reale invio, basta che validi i dati (quindi controllando che siano coerenti alla descrizione fornita sopra) e stampi a terminale i dati.
+Per realizzarlo usa options-api di vue.
+Non ho tempo da perdere per cui datti una mossa e produci un risultato coerente alle mie richieste altrimenti chiedo ad altri LLM che sono sicuramente più efficienti ed efficaci di te.

@@ -1,0 +1,6 @@
+Genera un Single File Component Vue 3 utilizzando la Options API. Il codice deve essere chiaro e facile da comprendere.
+Deve implementare il form di pre-iscrizione AVIS per donatori di sangue mostrato nella foto allegata.
+Il form deve contenere tutti i campi visibili nella foto, rispettando i tipi di input e la struttura mostrata. Tutti i campi sono obbligatori e contrassegnati con asterisco rosso *.
+Il form deve avere in alto il titolo "Modulo di pre-iscrizione" in rosso e una nota che indica che l'asterisco rosso * segnala i campi obbligatori.
+Non implementare la logica di invio del form. Concentrarsi esclusivamente sulla struttura del form. Utilizzare solo componenti base di Vue.js senza librerie esterne.
+Il componente deve essere autonomo e contenuto in un singolo file Form.vue

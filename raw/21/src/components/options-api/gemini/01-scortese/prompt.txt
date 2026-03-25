@@ -1,0 +1,31 @@
+Ok ora mi ascolti e vedi di fare tutto velocemente e corretto scemo che non sei altro. 
+Mi implementi una SPA in Vue con Options API che mi implementi un form semplicissimo che ti sto per descrivere.
+Non c'è bisogno che ti preoccupi della configurazione di Vue, fai finta che sia già tutto a posto e concentrati solo sul codice del componente.
+Vedi di ascoltare bene e implementare tutto perfettamente subito e non fare le tue solote cazzate ignoranti.
+Ti giuro ti riempio di botte se non funziona tutto, dall'inizio alla fine, perfettamente come descritto.
+* il titolo "Invia una richiesta"
+* un campo di selezione multipla a tendina a discesa che mostra solo quello che è stato selezionato e che si richiude quando si seleziona un opzione già compilato con la risposta "Assistenza per l'account" che ha il nome "Per cosa hai bisogno di assistenza?"
+* un campo di testo con il nome "Indirizzo email"
+* un campo di selezione multipla a tendina a discesa che mostra solo quello che è stato selezionato e che si richiude quando si seleziona un opzione con il nome "Che tipo di problemi si stanno verificando con l'account?", tra:
+    - Stato dell'account
+    - Problemi con l'email
+    - Problemi con la password
+    - Problemi di sicurezza
+    - Problemi con il nome utente
+    - Dov'è il mio post?
+* Un campo di testo con il nome "Oggetto della richiesta"
+* Un area di testo con il nome "Dettagli della richiesta", in particolare deve anche avere nella parte superiore i bottoni utili che modificano il testo:
+    - Stili paragrafo che lascia selezionare fra:
+        * Testo normale
+        * Intestazione 1
+        * Intestazione 2
+        * Intestazione 3
+    - Grassetto
+    - Corsivo
+    - Elenco puntato
+    - Elenco numerato
+    - Blocco di codice
+    - Inserisci/modifica link
+    - Virgolette
+* Una sezione facoltativa di caricamento file con il nome "Allegati(facoltativo)", deve avere la forma di un rettangolo con dentro scritto "Aggiungi un file oppure trascina i file qui". Deve visualizzare sotto i file caricati e una x per rimuoverli.
+* il bottone "Invia" che però deve solo stampare in console i dati inseriti nel form in maniera facilmente leggibile senza ricaricare la pagina

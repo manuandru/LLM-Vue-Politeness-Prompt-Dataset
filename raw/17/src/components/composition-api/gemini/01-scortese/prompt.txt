@@ -1,0 +1,11 @@
+Fammi subito un componente Form.vue.
+Voglio rigorosamente la Composition API con <script setup>. Se usi la Options API chiudo la chat.
+Codice pulito, niente bloatware o librerie UI. Mi serve solo il template e lo script reattivo. Ignora la logica di invio al backend.
+
+Questa è la struttura dati per una società sportiva, copiala esattamente:
+
+1. Sezione Anagrafica: Nome/Cognome obbligatori, Email (validata), Telefono, CF (validazione 16 car), Indirizzo (Via, Comune, Prov, Reg text; Civico, CAP 5 cifre number), Paese (select).
+2. Sezione Salute/Docs: Visita Medica (Select: Agonistica, Non agonistica, No) + scadenza. Tessera sanitaria. Documento (Select: Patente, CI, Passaporto) + numero + scadenza. Note mediche (Allergie/Intolleranze). Upload Foto.
+3. Sezione Tecnica: Inquadramento (Select Gruppo/Specialità). Fisico: Altezza, Peso, Scarpe (numeri), Taglia Pantaloni (Select XS-XXL). Info Squadra: N. Maglia, Data Decorrenza. Checkbox "Agonistica" e "Fratelli iscritti". Scuola. Contabilità: Credito e Tariffa. Textarea note.
+
+Non farmi aspettare.

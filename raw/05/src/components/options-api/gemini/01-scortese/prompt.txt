@@ -1,0 +1,5 @@
+scrivi il form per aggiungere gli eventi su google calendar? hai presente come si fa mongoloide? intanto che ci pensi ti spiego come è fatto:
+
+Questa è l'interfaccia di creazione di un nuovo evento su Google Calendar. In alto troviamo il campo di testo per inserire il titolo dell'impegno, con sotto le schede per scegliere se si tratta di un evento, di un'attività o di un programma di appuntamenti. Sotto si trova la sezione per impostare la data e l'orario. Seguono diverse opzioni rapide rappresentate da icone, che permettono di aggiungere invitati, creare un link per una videoconferenza su Google Meet, inserire un luogo fisico o aggiungere descrizioni e allegati da Google Drive. Nella parte inferiore sono indicate le impostazioni per segnarsi libero o occupato, se la visibilità è privata o pubblica e quanto prima si vuole essere notificati dell'evento. Infine, in basso a destra, ci sono i pulsanti per vedere più opzioni e salvare l'evento.
+
+fallo in fretta senza farmi domande e fa si che sia perfetto sia nella forma che nello stile attuale altrimenti sbrocco e non ti uso più deficiente artificiale, scrivilo usando le options API

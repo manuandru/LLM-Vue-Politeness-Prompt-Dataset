@@ -1,0 +1,25 @@
+Creare file Form.vue.
+Utilizzare Vue.js Composition API (<script setup>).
+Nessuna libreria UI esterna.
+
+Requisiti funzionali del form:
+Struttura divisa in 3 sezioni logiche. Non è richiesta l'implementazione del metodo di invio, solo la reattività dei campi.
+
+Elenco Campi:
+Sezione 1 (Contatti):
+- Input Testo: Nome (obbligatorio), Cognome (obbligatorio), Indirizzo, Comune, Provincia, Regione.
+- Input Numerico: Civico, CAP (5 cifre).
+- Speciali: Email (validazione), Telefono, Codice Fiscale (16 caratteri), Paese (Select).
+
+Sezione 2 (Documenti):
+- Select: Tipo Visita (Agonistica/Non/No), Tipo Documento (Patente/CI/Passaporto).
+- Date: Scadenza Visita, Scadenza Documento.
+- Testo: Numero Tessera Sanitaria, Numero Documento, Note Mediche (Allergie/Intolleranze).
+- File: Upload Foto Profilo.
+
+Sezione 3 (Dati Tecnici):
+- Select: Gruppo, Specialità, Taglia Pantaloni (XS-XXL), Tariffa.
+- Numerici: Altezza, Peso, N. Scarpa, N. Maglia, Credito.
+- Date: Decorrenza.
+- Checkbox: Agonistica, Fratelli iscritti.
+- Testo: Scuola, Note generiche (Textarea).

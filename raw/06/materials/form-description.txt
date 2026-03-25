@@ -1,0 +1,1 @@
+Il form scelto è quello per contattare l'assistenza utenti di Europass, lo strumento creato dall'Unione Europea per creare Curriculum Vitae. Oltre ai classici campi di anagrafica, ci sono anche campi di scelta della nazionalità, paese, lingua preferita e lingua secondaria tramite listbox; ovviamente in fondo c'è anche una textarea per la richiesta vera e propria di assistenza.

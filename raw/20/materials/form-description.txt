@@ -1,0 +1,5 @@
+Form di contatto del sito di OpenCV.
+Presenza dei campi: Name, Subject, Email, Message, SEND button.
+In alto a sinistra il logo di OpenCV, al centro il titolo "Contact Us" con dietro uno sfondo di ufficio sovrastato da un gradiente in trasparenza da sinistra a destra con i colori viola, azzurro, verde acqua.
+Sotto il titolo troviamo, a sfondo bianco, il form e una mappa centrata all'indirizzo "445 Sherman Ave, Palo Alto, CA, 94306, USA".
+I campi del form sono disposti così: Name e Subject uno di fianco all'altro, subito sotto Email e sotto ancora Message (l'unico più alto degli altri). Sotto, sulla sinistra, il button SEND con sfondo blu e testo bianco.
